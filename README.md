@@ -13,6 +13,7 @@ EZRUN TECH builds workspaces for finance and legal teams on top of your ERP, app
 
 - [1c-odata-ai-readiness](https://github.com/netbka/1c-odata-ai-readiness): checks whether a 1C database is ready for an AI assistant over OData.
 - [local-commander-mcp-agent](https://github.com/netbka/local-commander-mcp-agent): self-hosted MCP server for controlled local dev access.
+- [local-commander-recipes](https://github.com/netbka/local-commander-recipes): prompts with real answers, ChatGPT in the browser working on your own computer.
 
 ---
 
